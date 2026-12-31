@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEEAF2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><rect x="95" y="206.9" width="28" height="213.1" rx="14" fill="#D6CEE3" opacity="0.35"/>
+<rect x="139" y="144.9" width="28" height="275.1" rx="14" fill="#8A7FA6" opacity="0.49"/>
+<rect x="183" y="253.1" width="28" height="166.9" rx="14" fill="#6E6389" opacity="0.63"/>
+<rect x="227" y="228.0" width="28" height="192.0" rx="14" fill="#D6CEE3" opacity="0.77"/>
+<rect x="271" y="285.0" width="28" height="135.0" rx="14" fill="#8A7FA6" opacity="0.35"/>
+<rect x="315" y="259.8" width="28" height="160.2" rx="14" fill="#6E6389" opacity="0.49"/>
+<rect x="359" y="164.5" width="28" height="255.5" rx="14" fill="#D6CEE3" opacity="0.63"/>
+<rect x="403" y="179.1" width="28" height="240.9" rx="14" fill="#8A7FA6" opacity="0.77"/>
+<rect x="447" y="219.3" width="28" height="200.7" rx="14" fill="#6E6389" opacity="0.35"/>
+<rect x="491" y="230.0" width="28" height="190.0" rx="14" fill="#D6CEE3" opacity="0.49"/>
+<rect x="535" y="275.9" width="28" height="144.1" rx="14" fill="#8A7FA6" opacity="0.63"/>
+<rect x="579" y="233.3" width="28" height="186.7" rx="14" fill="#6E6389" opacity="0.77"/>
+<rect x="623" y="143.4" width="28" height="276.6" rx="14" fill="#D6CEE3" opacity="0.35"/>
+<rect x="667" y="217.6" width="28" height="202.4" rx="14" fill="#8A7FA6" opacity="0.49"/>
+<circle cx="720" cy="110" r="40" fill="#8A7FA6" opacity="0.8"/></g>
+<rect width="800" height="500" fill="#EEEAF2" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#302B3A" opacity="0.28">l</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#302B3A" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#302B3A" opacity="0.45">LIFE</text>
+</svg>

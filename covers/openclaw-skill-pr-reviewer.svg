@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0ECE6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><path d="M 571.1 319.1 A 70 70 0 0 1 606.4 197.6" fill="none" stroke="#A9835A" stroke-width="15.4" stroke-linecap="round" opacity="0.14"/>
+<path d="M 633.3 337.3 A 114 114 0 0 1 527.3 140.8" fill="none" stroke="#8C6742" stroke-width="13.3" stroke-linecap="round" opacity="0.19"/>
+<path d="M 471.7 381.0 A 158 158 0 0 1 700.1 177.0" fill="none" stroke="#DDD0BE" stroke-width="6.4" stroke-linecap="round" opacity="0.24"/>
+<path d="M 691.7 403.2 A 202 202 0 0 1 360.4 218.8" fill="none" stroke="#A9835A" stroke-width="7.5" stroke-linecap="round" opacity="0.29"/>
+<path d="M 414.9 448.7 A 246 246 0 0 1 794.5 175.6" fill="none" stroke="#8C6742" stroke-width="12.8" stroke-linecap="round" opacity="0.34"/>
+<path d="M 820.1 378.2 A 290 290 0 0 1 371.5 29.6" fill="none" stroke="#DDD0BE" stroke-width="11.0" stroke-linecap="round" opacity="0.39"/>
+<path d="M 882.5 163.1 A 334 334 0 0 1 415.9 551.3" fill="none" stroke="#A9835A" stroke-width="10.7" stroke-linecap="round" opacity="0.44"/>
+<circle cx="560" cy="250" r="42" fill="#A9835A" opacity="0.9"/>
+<circle cx="554" cy="244" r="10" fill="#F0ECE6" opacity="0.7"/></g>
+<rect width="800" height="500" fill="#F0ECE6" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#362D26" opacity="0.28">o</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#362D26" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#362D26" opacity="0.45">SKILLS</text>
+</svg>

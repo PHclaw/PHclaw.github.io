@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEEAF2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><path d="M 560.1 320.0 A 70 70 0 0 1 585.6 184.9" fill="none" stroke="#8A7FA6" stroke-width="6.3" stroke-linecap="round" opacity="0.14"/>
+<path d="M 626.4 342.7 A 114 114 0 0 1 460.2 194.8" fill="none" stroke="#6E6389" stroke-width="15.4" stroke-linecap="round" opacity="0.19"/>
+<path d="M 713.0 210.4 A 158 158 0 0 1 462.8 374.5" fill="none" stroke="#D6CEE3" stroke-width="11.6" stroke-linecap="round" opacity="0.24"/>
+<path d="M 658.0 426.6 A 202 202 0 0 1 427.5 97.5" fill="none" stroke="#8A7FA6" stroke-width="6.2" stroke-linecap="round" opacity="0.29"/>
+<path d="M 373.8 410.8 A 246 246 0 0 1 632.6 15.0" fill="none" stroke="#6E6389" stroke-width="11.6" stroke-linecap="round" opacity="0.34"/>
+<path d="M 776.2 443.3 A 290 290 0 0 1 426.1 -7.2" fill="none" stroke="#D6CEE3" stroke-width="15.1" stroke-linecap="round" opacity="0.39"/>
+<path d="M 508.1 579.9 A 334 334 0 0 1 719.4 -43.5" fill="none" stroke="#8A7FA6" stroke-width="8.3" stroke-linecap="round" opacity="0.44"/>
+<circle cx="560" cy="250" r="42" fill="#8A7FA6" opacity="0.9"/>
+<circle cx="554" cy="244" r="10" fill="#EEEAF2" opacity="0.7"/></g>
+<rect width="800" height="500" fill="#EEEAF2" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#302B3A" opacity="0.28">t</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#302B3A" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#302B3A" opacity="0.45">LIFE</text>
+</svg>

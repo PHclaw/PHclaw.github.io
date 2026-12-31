@@ -1,15 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PHclaw · AgentFlow 作者</title>
-<meta name="description" content="PHclaw（PH penguin）—— AgentFlow 作者。自托管 AI Agent 平台，拖拽工作流、知识库 RAG、27 个技能，一条 docker compose 装进自己的机房。">
+<title>PHclaw · 开源开发者 | AgentFlow 作者</title>
+<meta name="description" content="PHclaw（PH penguin）—— AgentFlow 作者，149 个开源项目：自托管 AI Agent 平台、开发者工具、效率与生活应用。项目轮盘交互式展示，附技术博客。">
 <link rel="canonical" href="https://phclaw.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PHclaw · AgentFlow 作者">
-<meta property="og:description" content="自托管 AI Agent 平台 AgentFlow 作者的个人主页与踩坑笔记。">
+<meta property="og:title" content="PHclaw · 开源开发者 | AgentFlow 作者">
+<meta property="og:description" content="把 149 个开源项目放上一张可旋转的轮盘——Agent 平台、开发工具、效率应用，点击查看细节与源码。">
 <meta property="og:url" content="https://phclaw.github.io/">
+<meta property="og:image" content="https://phclaw.github.io/image.jpg">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,247 +26,227 @@
   "sameAs": [
     "https://github.com/PHclaw",
     "https://github.com/Zaneph1",
-    "https://phclaw.github.io/agentflow/"
+    "https://phclaw.github.io/blog/"
   ],
   "knowsAbout": ["AI Agent", "自托管", "FastAPI", "React", "Git", "开源项目维护"],
   "worksFor": {"@type": "Organization", "name": "独立开源项目"}
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #fafbfc;
-    --surface: #ffffff;
-    --surface-soft: #f5f7fa;
-    --border: #e5e9f0;
-    --text: #1f2937;
-    --muted: #6b7280;
-    --primary: #4f46e5;
-    --primary-soft: #eef2ff;
-    --accent: #0891b2;
-    --green: #059669;
-    --shadow: 0 1px 3px rgba(16,24,40,.06), 0 8px 24px rgba(16,24,40,.04);
-    --radius: 14px;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: var(--bg); color: var(--text); line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; text-decoration: none; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-  /* Header */
-  header { padding: 72px 0 44px; text-align: center; }
-  .avatar {
-    width: 76px; height: 76px; border-radius: 22px; margin: 0 auto 22px;
-    background: linear-gradient(135deg, #4f46e5, #0891b2);
-    color: #fff; display: flex; align-items: center; justify-content: center;
-    font-size: 34px; font-weight: 700; letter-spacing: -2px;
-    box-shadow: 0 8px 24px rgba(79,70,229,.2);
-  }
-  h1 { font-size: 38px; font-weight: 700; letter-spacing: -.8px; margin-bottom: 8px; }
-  .subtitle { font-size: 17px; color: var(--muted); max-width: 640px; margin: 0 auto 26px; }
-  .badges { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-  .badge {
-    display: inline-flex; align-items: center; gap: 7px;
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 500;
-    box-shadow: var(--shadow); transition: transform .15s, border-color .15s;
-  }
-  .badge:hover { transform: translateY(-2px); border-color: var(--primary); }
-  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
-
-  /* Hero project */
-  .hero { padding: 0 0 64px; }
-  .hero-card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 20px; overflow: hidden; box-shadow: var(--shadow);
-  }
-  .hero-visual {
-    background: var(--primary-soft); padding: 28px 28px 0;
-    display: flex; align-items: flex-end; justify-content: center;
-  }
-  .hero-visual img {
-    width: 100%; max-width: 900px; display: block;
-    border-radius: 12px 12px 0 0;
-    box-shadow: 0 12px 32px rgba(16,24,40,.12);
-  }
-  .hero-body { padding: 32px 36px 36px; }
-  .hero-top { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
-  .hero-name { font-size: 28px; font-weight: 700; letter-spacing: -.5px; }
-  .pill {
-    font-size: 12px; font-weight: 600; padding: 4px 11px;
-    border-radius: 999px; background: var(--primary-soft); color: var(--primary);
-  }
-  .pill.green { background: #ecfdf5; color: var(--green); }
-  .hero-desc { font-size: 16px; color: var(--muted); max-width: 760px; margin-bottom: 22px; }
-  .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 26px; }
-  .feature { background: var(--surface-soft); border-radius: 10px; padding: 16px 18px; }
-  .feature b { display: block; font-size: 15px; margin-bottom: 4px; }
-  .feature span { font-size: 13px; color: var(--muted); }
-  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 20px; border-radius: 9px; font-size: 14px; font-weight: 600;
-    transition: transform .15s, box-shadow .15s;
-  }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 6px 18px rgba(79,70,229,.22); }
-  .btn-ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-
-  /* Section */
-  section { padding: 0 0 64px; }
-  .sec-head { margin-bottom: 26px; }
-  .sec-head h2 { font-size: 24px; font-weight: 700; letter-spacing: -.4px; }
-  .sec-head p { color: var(--muted); font-size: 14px; margin-top: 4px; }
-
-  /* Gallery */
-  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .shot {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
-  }
-  .shot img { width: 100%; display: block; background: var(--surface-soft); }
-  .shot-cap { padding: 14px 18px 16px; }
-  .shot-cap b { font-size: 14px; }
-  .shot-cap span { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
-
-  /* Projects */
-  .stats { display: flex; flex-wrap: wrap; gap: 40px; padding: 24px 32px; background: var(--surface);
-           border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 24px; box-shadow: var(--shadow); }
-  .stat b { display: block; font-size: 26px; color: var(--primary); font-weight: 700; line-height: 1.2; }
-  .stat span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow);
-    transition: transform .15s, border-color .15s;
-  }
-  .card:hover { transform: translateY(-3px); border-color: var(--primary); }
-  .card h3 { font-size: 15px; margin-bottom: 6px; }
-  .card h3 a:hover { color: var(--primary); }
-  .card p { font-size: 13px; color: var(--muted); }
-  .tag { display: inline-block; font-size: 11px; color: var(--accent); background: #ecfeff;
-         border-radius: 5px; padding: 2px 7px; margin-top: 10px; }
-
-  footer { padding: 36px 0 48px; text-align: center; color: var(--muted); font-size: 13px;
-           border-top: 1px solid var(--border); }
-
-  @media (max-width: 860px) {
-    .features { grid-template-columns: repeat(2, 1fr); }
-    .gallery { grid-template-columns: 1fr; }
-    .grid { grid-template-columns: 1fr; }
-    .hero-body { padding: 24px; }
-    .stats { gap: 24px; padding: 20px; }
-    h1 { font-size: 30px; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./home.css?v=7" />
+<link rel="stylesheet" href="./style.css?v=9" />
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <div class="avatar">P</div>
-    <h1>PHclaw <span style="font-size:18px;color:var(--muted);font-weight:500">· PH penguin</span></h1>
-    <p class="subtitle">AgentFlow 作者。做能装进自己机房的 AI 工具 —— 数据不出内网，产物直接交到手上。</p>
-    <div class="badges">
-      <a class="badge" href="https://github.com/PHclaw/agentflow" target="_blank"><span class="dot"></span> AgentFlow · Apache-2.0</a>
-      <a class="badge" href="https://github.com/PHclaw?tab=followers" target="_blank">GitHub @PHclaw</a>
-      <a class="badge" href="https://phclaw.github.io/agentflow/" target="_blank">项目文档站</a>
-      <a class="badge" href="./blog/"><span class="dot"></span> 博客 · 踩坑笔记</a>
-      <a class="badge" href="https://github.com/PHclaw/agentflow/discussions" target="_blank"> Discussions</a>
-      <a class="badge" href="https://github.com/Zaneph1" target="_blank">🎓 学术账号 @Zaneph1</a>
-    </div>
-  </div>
+<header class="nav">
+  <a class="nav-brand" href="#top"><span class="brand-dot"></span>PHclaw</a>
+  <nav class="nav-links">
+    <a href="#top">首页</a>
+    <a href="#wheel">项目</a>
+    <a href="#about">关于</a>
+  </nav>
+  <a class="nav-gh" href="https://github.com/PHclaw" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    GitHub
+  </a>
 </header>
 
-<div class="wrap">
+<main id="top">
 
+  <!-- Hero -->
   <section class="hero">
-    <div class="hero-card">
-      <div class="hero-visual">
-        <img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/social/agentflow-social-1280x640.png"
-             alt="AgentFlow — 说一句话，PPT 和图片一起交给你">
+    <div class="hero-inner">
+      <img class="hero-avatar" src="./avatar.jpg" alt="PHclaw" width="88" height="88" />
+      <div class="eyebrow">HELLO, I'M PHCLAW</div>
+      <h1>把想法做成<span class="accent">能跑</span>的开源产品。</h1>
+      <p class="hero-sub">自托管 AI Agent 平台、开发者工具、效率与生活应用——我写代码，也把代码变成能用的东西。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#wheel">浏览项目 ↓</a>
+        <a class="btn" href="https://github.com/PHclaw" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
-      <div class="hero-body">
-        <div class="hero-top">
-          <span class="hero-name">AgentFlow</span>
-          <span class="pill">自托管 AI Agent 平台</span>
-          <span class="pill green">Apache-2.0 开源</span>
+      <div class="hero-stats">
+        <div class="hstat"><b id="stRepos">149</b><span>原创仓库</span></div>
+        <div class="hstat"><b id="stStars">223</b><span>GitHub Stars</span></div>
+        <div class="hstat"><b id="stFollow">38</b><span>Followers</span></div>
+        <div class="hstat"><b id="stSince">2026</b><span>开始开源</span></div>
+      </div>
+    </div>
+    <div class="hero-bg" aria-hidden="true"></div>
+  </section>
+
+  <!-- Wheel showcase -->
+  <section class="wheel-section" id="wheel">
+    <canvas id="stage"></canvas>
+    <div class="crumb" id="crumb">点击轮盘上的分类，浏览我的开源项目</div>
+    <button class="btn hidden wheel-collapse" id="btnCollapse">收起轮盘 <kbd>Esc</kbd></button>
+    <div class="wheel-hint" id="wheelHint">7 个分类 · 64 个项目 · 点击扇区开始</div>
+
+    <section class="carousel-layer" id="carouselLayer" aria-hidden="true">
+      <div class="car-head">
+        <div class="car-kicker" id="carKicker"></div>
+        <h2 class="car-title" id="carTitle"></h2>
+        <div class="car-sub" id="carSub"></div>
+      </div>
+      <div class="car-viewport">
+        <button class="car-arrow left" id="carPrev" aria-label="上一个">‹</button>
+        <div class="car-track" id="carTrack"></div>
+        <button class="car-arrow right" id="carNext" aria-label="下一个">›</button>
+      </div>
+      <div class="car-controls">
+        <div class="car-dots" id="carDots"></div>
+        <div class="car-counter" id="carCounter"></div>
+      </div>
+    </section>
+
+    <aside class="detail" id="detail" aria-hidden="true">
+      <div class="detail-inner">
+        <div class="detail-bar"><span class="detail-code" id="dCode"></span><button class="icon-btn" id="dClose" title="关闭">✕</button></div>
+        <div class="detail-cover" id="dCover"></div>
+        <div class="detail-kicker" id="dKicker"></div>
+        <h2 class="detail-title" id="dTitle"></h2>
+        <div class="detail-tagline" id="dTagline"></div>
+        <div class="detail-meta" id="dMeta"></div>
+        <div class="detail-actions" id="dActions"></div>
+        <div class="detail-scroll" id="dScroll"></div>
+      </div>
+      <div class="detail-foot" id="dFoot"></div>
+    </aside>
+
+    <div class="tooltip" id="tooltip"></div>
+  </section>
+
+  <!-- Featured projects -->
+  <section class="featured" id="featured">
+    <div class="featured-inner">
+      <div class="eyebrow">FEATURED WORK</div>
+      <h2>重点项目</h2>
+      <p class="featured-sub">选几个最能代表我方向的作品——完整的代码、文档与思路都在 GitHub 上。</p>
+      <div class="feat-hero" id="featHero"></div>
+      <div class="feat-grid" id="featGrid"></div>
+    </div>
+  </section>
+
+  <!-- Academic GitHub -->
+  <section class="research" id="research">
+    <div class="research-inner">
+      <div class="eyebrow">ACADEMIC GITHUB</div>
+      <h2>学术主页</h2>
+      <p class="research-sub">论文、数据集与科研代码发布在学术 GitHub 账号，欢迎关注与引用。</p>
+      <a class="academic-banner" href="https://github.com/Zaneph1" target="_blank" rel="noopener">
+        <img class="ab-mark" src="./academic-avatar.jpg" alt="Zaneph1" />
+        <div class="ab-body">
+          <div class="ab-name">github.com/Zaneph1 <span class="ab-arrow">↗</span></div>
+          <div class="ab-desc">Peng Hui · 学术账号 · 数据集 · 研究代码 · 论文与实验</div>
         </div>
-        <p class="hero-desc">拖拽式工作流 + 知识库 RAG + 27 个内置技能 + 安卓客户端。默认 SQLite 单机可跑，一条 <code>docker compose</code> 起两个容器，数据全部留在自己的机器上。</p>
-        <div class="features">
-          <div class="feature"><b>一台小机器就够</b><span>2 容器 + 1 个 SQLite 文件，不装 PG / Redis</span></div>
-          <div class="feature"><b>模型随便换</b><span>任意 OpenAI 兼容端点，界面改完即生效</span></div>
-          <div class="feature"><b>产物真的交付</b><span>xlsx / pptx / png 作为附件回传并内联预览</span></div>
-          <div class="feature"><b>手机也能用</b><span>Capacitor 打的安卓包，Release 直接下</span></div>
+        <span class="ab-cta">前往学术主页</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="eyebrow">ABOUT ME</div>
+      <h2>三个方向，一个习惯：<span class="accent">开源</span></h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>AI Agent</h3>
+          <p>自托管 Agent 平台与基础设施——工作流编排、记忆、可观测性、MCP 工具链，让 Agent 真正落地可运维。</p>
         </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="http://159.75.21.251:3000/" target="_blank">在线体验 →</a>
-          <a class="btn btn-ghost" href="https://github.com/PHclaw/agentflow" target="_blank">查看源码</a>
-          <a class="btn btn-ghost" href="https://github.com/PHclaw/agentflow/wiki" target="_blank">Wiki 入门</a>
-          <a class="btn btn-ghost" href="https://phclaw.github.io/agentflow/" target="_blank">完整文档</a>
+        <div class="about-card">
+          <h3>开发者工具</h3>
+          <p>提交信息、变更日志、代码审查、密钥扫描……把重复劳动交给工具，写更少但更有用的代码。</p>
         </div>
+        <div class="about-card">
+          <h3>效率与生活</h3>
+          <p>习惯追踪、情绪记录、番茄钟、小游戏——用轻量应用给日常加点秩序和乐趣。</p>
+        </div>
+      </div>
+      <div class="stack">
+        <span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">React</span>
+        <span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Next.js</span>
+        <span class="chip">Docker</span><span class="chip">MCP</span><span class="chip">LLM / RAG</span>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="sec-head">
-      <h2>它长什么样</h2>
-      <p>全部是真实运行截图，没有概念图</p>
-    </div>
-    <div class="gallery">
-      <div class="shot">
-        <img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/05-workflow.png" alt="工作流画布">
-        <div class="shot-cap"><b>工作流画布</b><span>六类节点拖进画布，连线即时生效，执行时节点逐个点亮</span></div>
-      </div>
-      <div class="shot">
-        <img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/06-chat.png" alt="对话与产物交付">
-        <div class="shot-cap"><b>对话里直接出文件</b><span>一句话做 PPT，xlsx / png / pptx 作为附件回传并内联预览</span></div>
-      </div>
-      <div class="shot">
-        <img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/09-skills.png" alt="技能广场">
-        <div class="shot-cap"><b>技能广场</b><span>27 个技能目录，加一个带 SKILL.md 的文件夹就是新能力</span></div>
-      </div>
-      <div class="shot">
-        <img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/04-agent-create.png" alt="Agent 配置">
-        <div class="shot-cap"><b>Agent 配置</b><span>提示词、模型、技能在一个页面里配完，不用改代码</span></div>
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>联系我</h2>
+      <p class="contact-sub">最快的联系方式是通过 GitHub——欢迎 Issue 交流、提建议，或一起合作开源。</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://github.com/PHclaw" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          <h3>GitHub</h3>
+          <p>全部开源项目与代码，欢迎 Star / Fork / PR。</p>
+          <span class="cc-link">github.com/PHclaw ↗</span>
+        </a>
+        <a class="contact-card" href="https://phclaw.github.io" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <h3>Blog</h3>
+          <p>项目动态、技术笔记与思考，持续更新。</p>
+          <span class="cc-link">phclaw.github.io ↗</span>
+        </a>
+        <a class="contact-card" href="https://github.com/PHclaw/agentflow/issues" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <h3>Issues</h3>
+          <p>有问题或想法？直接在项目下开个 Issue，我看到会回复。</p>
+          <span class="cc-link">github.com/PHclaw/agentflow/issues ↗</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="sec-head">
-      <h2>其他项目</h2>
-      <p>一些围绕 Agent 生态做的小工具与技能</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><b>164</b><span>Repositories</span></div>
-      <div class="stat"><b>218</b><span>Total stars</span></div>
-      <div class="stat"><b>70</b><span>Skills</span></div>
-      <div class="stat"><b>100%</b><span>Open source</span></div>
-    </div>
-    <div class="grid">
-      <div class="card"><h3><a href="https://github.com/PHclaw/smeltlab" target="_blank">smeltlab</a></h3><p>数据清洗与模型实验的轻量工作台。</p><span class="tag">Python</span></div>
-      <div class="card"><h3><a href="https://github.com/PHclaw/ai-finance-manager" target="_blank">ai-finance-manager</a></h3><p>面向个人与小团队的 AI 财务管理助手。</p><span class="tag">AI</span></div>
-      <div class="card"><h3><a href="https://github.com/PHclaw/agent-rewind" target="_blank">agent-rewind</a></h3><p>Agent 执行过程回放与调试工具。</p><span class="tag">DevTools</span></div>
-      <div class="card"><h3><a href="https://github.com/PHclaw/engram" target="_blank">engram</a></h3><p>Agent 记忆层实验项目。</p><span class="tag">Memory</span></div>
-      <div class="card"><h3><a href="https://github.com/PHclaw/meeting-minutes" target="_blank">meeting-minutes</a></h3><p>会议记录 → 决议与行动项表格的技能。</p><span class="tag">Skill</span></div>
-      <div class="card"><h3><a href="https://github.com/PHclaw?tab=repositories" target="_blank">查看全部 164 个仓库 →</a></h3><p>包含 OpenClaw Skills 与 Claude Code Skills 系列。</p><span class="tag">More</span></div>
-    </div>
-  </section>
+</main>
 
-</div>
-
-<footer>
-  <div class="wrap">
-    PHclaw · AgentFlow 作者 · <a href="https://github.com/PHclaw" target="_blank" style="color:var(--primary)">github.com/PHclaw</a>
+<footer class="footer">
+  <div class="foot-inner">
+    <div class="foot-left">
+      <a class="nav-brand" href="#top"><span class="brand-dot"></span>PHclaw</a>
+      <span class="foot-note">用轮盘展示开源作品 · <a href="https://github.com/PHclaw" target="_blank" rel="noopener">github.com/PHclaw</a></span>
+    </div>
+    <div class="foot-right">
+      <a href="https://github.com/PHclaw" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://phclaw.github.io" target="_blank" rel="noopener">Blog</a>
+    </div>
   </div>
 </footer>
 
+<div class="modal-backdrop" id="featModal" aria-hidden="true">
+  <div class="feat-modal">
+    <div class="fm-cover" id="fmCover"></div>
+    <div class="fm-body">
+      <div class="detail-bar"><span class="detail-code" id="fmCode"></span><button class="icon-btn" id="fmClose" title="关闭">✕</button></div>
+      <div class="detail-kicker" id="fmKicker"></div>
+      <h2 class="detail-title" id="fmTitle"></h2>
+      <div class="detail-tagline" id="fmTagline"></div>
+      <div class="detail-meta" id="fmMeta"></div>
+      <div class="detail-actions" id="fmActions"></div>
+      <div class="detail-scroll" id="fmScroll"></div>
+      <div class="fm-foot">
+        <button class="act-btn" id="fmGoWheel">去轮盘中查看 ↓</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modalFind" aria-hidden="true">
+  <div class="modal">
+    <div class="modal-head">
+      <input id="searchInput" class="search-input" type="search" placeholder="搜索项目、分类或技术栈…" autocomplete="off" />
+      <button class="btn" data-close-modal>Esc</button>
+    </div>
+    <div class="search-chips" id="searchChips"></div>
+    <div class="modal-body" id="searchResults"></div>
+    <div class="modal-foot"><span>直接跳转到任意项目</span><span><kbd>↑</kbd><kbd>↓</kbd> 选择 · <kbd>Enter</kbd> 打开</span></div>
+  </div>
+</div>
+
+<script src="./projects.js"></script>
+<script src="./app.js?v=5"></script>
 </body>
 </html>

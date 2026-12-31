@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://phclaw.github.io/</loc><lastmod>2026-11-20</lastmod><priority>1.0</priority></url>
+  <url><loc>https://phclaw.github.io/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
   <url><loc>https://phclaw.github.io/blog/ml-04-rag-system.html</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://phclaw.github.io/blog/ml-05-accuracy-trap.html</loc><lastmod>2026-11-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://phclaw.github.io/blog/ml-06-minimal-pipeline.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
@@ -11,8 +11,6 @@
   <url><loc>https://phclaw.github.io/blog/rag-troubleshooting.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://phclaw.github.io/blog/codeql-471-to-5.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://phclaw.github.io/blog/git-merge-silent-deletion.html</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
-  <url><loc>https://phclaw.github.io/agentflow/</loc><lastmod>2026-11-20</lastmod><priority>0.8</priority></url>
-  <url><loc>https://phclaw.github.io/agentflow/en.html</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url>
     <loc>https://phclaw.github.io/blog/agent-collab-chain.html</loc>
     <lastmod>2026-11-25</lastmod>

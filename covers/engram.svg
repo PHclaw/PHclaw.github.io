@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EDF0E8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><path d="M 0 130 C 180 62, 340 198, 520 89 S 760 164, 800 110 L 800 500 L 0 500 Z" fill="#CFD8C4" opacity="0.18"/>
+<path d="M 0 172 C 180 137, 340 207, 520 151 S 760 189, 800 152 L 800 500 L 0 500 Z" fill="#7C9070" opacity="0.26"/>
+<path d="M 0 214 C 180 178, 340 250, 520 192 S 760 232, 800 194 L 800 500 L 0 500 Z" fill="#5B7050" opacity="0.34"/>
+<path d="M 0 256 C 180 216, 340 296, 520 232 S 760 276, 800 236 L 800 500 L 0 500 Z" fill="#CFD8C4" opacity="0.42"/>
+<path d="M 0 298 C 180 246, 340 350, 520 267 S 760 324, 800 278 L 800 500 L 0 500 Z" fill="#7C9070" opacity="0.50"/>
+<path d="M 0 340 C 180 298, 340 382, 520 315 S 760 361, 800 320 L 800 500 L 0 500 Z" fill="#5B7050" opacity="0.58"/>
+<circle cx="620" cy="110" r="34" fill="#5B7050" opacity="0.85"/></g>
+<rect width="800" height="500" fill="#EDF0E8" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#2E362A" opacity="0.28">e</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#2E362A" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#2E362A" opacity="0.45">AGENT-INFRA</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEEAF2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><ellipse cx="400" cy="250" rx="300" ry="150" fill="none" stroke="#D6CEE3" stroke-width="2" opacity="0.6" transform="rotate(-18 400 250)"/>
+<ellipse cx="400" cy="250" rx="230" ry="115" fill="none" stroke="#6E6389" stroke-width="2" opacity="0.5" transform="rotate(24 400 250)"/>
+<circle cx="400" cy="250" r="96" fill="#8A7FA6" opacity="0.9"/>
+<circle cx="400" cy="250" r="60" fill="#EEEAF2" opacity="0.55"/>
+<circle cx="681.9" cy="306.4" r="16" fill="#6E6389" opacity="0.85"/>
+<circle cx="183.9" cy="206.7" r="13" fill="#8A7FA6" opacity="0.85"/>
+<circle cx="187.9" cy="366.7" r="10" fill="#D6CEE3" opacity="0.85"/>
+<circle cx="547.8" cy="153.1" r="9" fill="#302B3A" opacity="0.85"/></g>
+<rect width="800" height="500" fill="#EEEAF2" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#302B3A" opacity="0.28">S</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#302B3A" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#302B3A" opacity="0.45">LIFE</text>
+</svg>

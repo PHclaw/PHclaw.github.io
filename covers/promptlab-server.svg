@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+<feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F0E4"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g><path d="M 0 130 C 180 61, 340 199, 520 89 S 760 164, 800 110 L 800 500 L 0 500 Z" fill="#E5D7B2" opacity="0.18"/>
+<path d="M 0 172 C 180 126, 340 218, 520 144 S 760 195, 800 152 L 800 500 L 0 500 Z" fill="#C49A4B" opacity="0.26"/>
+<path d="M 0 214 C 180 168, 340 260, 520 187 S 760 237, 800 194 L 800 500 L 0 500 Z" fill="#A67E34" opacity="0.34"/>
+<path d="M 0 256 C 180 203, 340 309, 520 224 S 760 282, 800 236 L 800 500 L 0 500 Z" fill="#E5D7B2" opacity="0.42"/>
+<path d="M 0 298 C 180 265, 340 331, 520 278 S 760 314, 800 278 L 800 500 L 0 500 Z" fill="#C49A4B" opacity="0.50"/>
+<path d="M 0 340 C 180 275, 340 405, 520 301 S 760 372, 800 320 L 800 500 L 0 500 Z" fill="#A67E34" opacity="0.58"/>
+<circle cx="620" cy="110" r="34" fill="#A67E34" opacity="0.85"/></g>
+<rect width="800" height="500" fill="#F4F0E4" opacity="0.02" filter="url(#grain)"/>
+<text x="42" y="466" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#3B3324" opacity="0.28">p</text>
+<line x1="42" y1="48" x2="120" y2="48" stroke="#3B3324" stroke-width="1.5" opacity="0.25"/>
+<text x="42" y="38" font-family="monospace" font-size="13" letter-spacing="2" fill="#3B3324" opacity="0.45">PROMPT</text>
+</svg>
