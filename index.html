@@ -3,17 +3,41 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PHclaw · 开源开发者 | AgentFlow 作者</title>
 <meta name="description" content="PHclaw（PH penguin）—— AgentFlow 作者，149 个开源项目：自托管 AI Agent 平台、开发者工具、效率与生活应用。项目轮盘交互式展示，附技术博客。">
+<meta name="author" content="PHclaw">
+<meta name="keywords" content="PHclaw, AgentFlow, AI Agent, 开源项目, 自托管, FastAPI, React, TypeScript, Python, MCP, RAG, 开发者工具">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#faf8f4">
 <link rel="canonical" href="https://phclaw.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="PHclaw">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="PHclaw · 开源开发者 | AgentFlow 作者">
 <meta property="og:description" content="把 149 个开源项目放上一张可旋转的轮盘——Agent 平台、开发工具、效率应用，点击查看细节与源码。">
 <meta property="og:url" content="https://phclaw.github.io/">
 <meta property="og:image" content="https://phclaw.github.io/image.jpg">
-<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PHclaw · 开源开发者 | AgentFlow 作者">
+<meta name="twitter:description" content="把 149 个开源项目放上一张可旋转的轮盘——Agent 平台、开发工具、效率应用，点击查看细节与源码。">
+<meta name="twitter:image" content="https://phclaw.github.io/image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PHclaw · 开源开发者",
+  "alternateName": "PH penguin",
+  "url": "https://phclaw.github.io/",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "PHclaw",
+    "url": "https://github.com/PHclaw"
+  }
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,15 +52,484 @@
     "https://github.com/Zaneph1",
     "https://phclaw.github.io/blog/"
   ],
-  "knowsAbout": ["AI Agent", "自托管", "FastAPI", "React", "Git", "开源项目维护"],
-  "worksFor": {"@type": "Organization", "name": "独立开源项目"}
+  "knowsAbout": [
+    "AI Agent",
+    "自托管",
+    "FastAPI",
+    "React",
+    "Git",
+    "开源项目维护"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "独立开源项目"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "PHclaw 开源项目集",
+  "description": "PHclaw 的开源项目清单：AI Agent 平台、Agent 基础设施、Prompt 工程、开发工具、AI 应用、效率与生活应用",
+  "numberOfItems": 64,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "agentflow",
+      "description": "自托管 AI Agent 平台：拖拽式工作流 + 知识库 RAG + 27 个内置技能，默认 SQLite 单机可跑，一条 docker compose 私有化部署",
+      "url": "https://github.com/PHclaw/agentflow"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "smeltlab",
+      "description": "AI 数据清洗 + 一键建模：上传脏数据，说一句话，拿到能训练的干净数据和模型",
+      "url": "https://github.com/PHclaw/smeltlab"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "phaiaagent",
+      "description": "Personal Help AI Agent",
+      "url": "https://github.com/PHclaw/phaiaagent"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "agent-orchestrator",
+      "description": "Multi-agent orchestration library for AI agents",
+      "url": "https://github.com/PHclaw/agent-orchestrator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "agent-observability",
+      "description": "Lightweight observability for AI agents",
+      "url": "https://github.com/PHclaw/agent-observability"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "agent-rewind",
+      "description": "Agent Rewind",
+      "url": "https://github.com/PHclaw/agent-rewind"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "geo-ai-agent",
+      "description": "企业 AI 可见度增长系统",
+      "url": "https://github.com/PHclaw/geo-ai-agent"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "smartbot",
+      "description": "SmartBot",
+      "url": "https://github.com/PHclaw/smartbot"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "engram",
+      "description": "One memory for all your agents",
+      "url": "https://github.com/PHclaw/engram"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "agentledger",
+      "description": "Local ledger for AI coding agents",
+      "url": "https://github.com/PHclaw/agentledger"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "mcpcheck",
+      "description": "Measure what an MCP server costs an agent: per-tool token weight, schema bloat, description gaps, stdout hygiene",
+      "url": "https://github.com/PHclaw/mcpcheck"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "agent-prompt-templates",
+      "description": "Reusable prompt templates for AI agents",
+      "url": "https://github.com/PHclaw/agent-prompt-templates"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "agent-tool-registry",
+      "description": "Lightweight tool registry and discovery system for AI agents",
+      "url": "https://github.com/PHclaw/agent-tool-registry"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "agent-output-parser",
+      "description": "Parse LLM outputs into structured data",
+      "url": "https://github.com/PHclaw/agent-output-parser"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "agent-mcp-client",
+      "description": "Lightweight MCP client for AI agents",
+      "url": "https://github.com/PHclaw/agent-mcp-client"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "agent-config-loader",
+      "description": "Multi-source config loader for AI agents",
+      "url": "https://github.com/PHclaw/agent-config-loader"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "agent-memory-store",
+      "description": "Lightweight isolated memory store for multi-agent systems",
+      "url": "https://github.com/PHclaw/agent-memory-store"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "promptlab",
+      "description": "Visual Prompt Engineering Lab",
+      "url": "https://github.com/PHclaw/promptlab"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "promptlab-server",
+      "description": "PromptLab Backend",
+      "url": "https://github.com/PHclaw/promptlab-server"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "prompt-optimizer",
+      "description": "PromptOptimizer - AI prompt optimization tool",
+      "url": "https://github.com/PHclaw/prompt-optimizer"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "PromptOptimizer",
+      "description": "AI prompt optimizer tool",
+      "url": "https://github.com/PHclaw/PromptOptimizer"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "envsync",
+      "description": "Secure multi-project environment variable manager",
+      "url": "https://github.com/PHclaw/envsync"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "cloudclip",
+      "description": "Cross-device encrypted clipboard sync for Windows / macOS /",
+      "url": "https://github.com/PHclaw/cloudclip"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "changeloggen",
+      "description": "Auto-generate changelogs from Git history using Conventional",
+      "url": "https://github.com/PHclaw/changeloggen"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "commitgen",
+      "description": "AI commit message generator from git diff, following Convent",
+      "url": "https://github.com/PHclaw/commitgen"
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "codereview-bot",
+      "description": "AI-powered GitHub PR code review bot with GPT-4 / Claude",
+      "url": "https://github.com/PHclaw/codereview-bot"
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "git-rel",
+      "description": "Generate changelogs from GitHub releases and merged PRs",
+      "url": "https://github.com/PHclaw/git-rel"
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "git-primer",
+      "description": "AI-powered changelog and release notes generator from git hi",
+      "url": "https://github.com/PHclaw/git-primer"
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "git-mood",
+      "description": "Analyze your git commits to visualize your coding mood, ener",
+      "url": "https://github.com/PHclaw/git-mood"
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "devcard",
+      "description": "Generate developer profile SVG cards for GitHub README",
+      "url": "https://github.com/PHclaw/devcard"
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "reporoulette",
+      "description": "Randomly discover amazing GitHub projects",
+      "url": "https://github.com/PHclaw/reporoulette"
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "logstream",
+      "description": "Lightweight log analysis engine with TUI + Web dual interfac",
+      "url": "https://github.com/PHclaw/logstream"
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "secretscanner",
+      "description": "Scan Git repositories for leaked secrets",
+      "url": "https://github.com/PHclaw/secretscanner"
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "code-review-ai",
+      "description": "AI-powered code review tool",
+      "url": "https://github.com/PHclaw/code-review-ai"
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "techdebt-warrior",
+      "description": "消灭技术债，成为代码勇士",
+      "url": "https://github.com/PHclaw/techdebt-warrior"
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "devstory",
+      "description": "GitHub contributor story visualizer",
+      "url": "https://github.com/PHclaw/devstory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "ai-love-analysis",
+      "description": "情侣聊天潜台词 AI 结构化分析平台",
+      "url": "https://github.com/PHclaw/ai-love-analysis"
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "ai-finance-manager",
+      "description": "一个 AI 驱动的个人/家庭财务管理 SaaS 系统",
+      "url": "https://github.com/PHclaw/ai-finance-manager"
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "wardrobe-iq",
+      "description": "AI 穿搭助手",
+      "url": "https://github.com/PHclaw/wardrobe-iq"
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "gift-whisperer",
+      "description": "礼物推荐官 — 不知道送什么？AI帮你选",
+      "url": "https://github.com/PHclaw/gift-whisperer"
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "streamstack",
+      "description": "AI-Native Screen Recording and Voiceover Studio",
+      "url": "https://github.com/PHclaw/streamstack"
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "fridg-chef",
+      "description": "FridgChef",
+      "url": "https://github.com/PHclaw/fridg-chef"
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "habitforge",
+      "description": "AI-powered habit tracking engine",
+      "url": "https://github.com/PHclaw/habitforge"
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "sched-conflict",
+      "description": "Visual weekly calendar with AI conflict detection",
+      "url": "https://github.com/PHclaw/sched-conflict"
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "subtrack",
+      "description": "Track subscriptions, monitor spending, and never miss a rene",
+      "url": "https://github.com/PHclaw/subtrack"
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "focusflow",
+      "description": "FocusFlow",
+      "url": "https://github.com/PHclaw/focusflow"
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "moodmosaic",
+      "description": "Daily mood color tracker with a visual mosaic of your feelin",
+      "url": "https://github.com/PHclaw/moodmosaic"
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "emotion-heatmap",
+      "description": "情绪热量图 - 一句话记录情绪，自动生成热力图",
+      "url": "https://github.com/PHclaw/emotion-heatmap"
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "waterpet",
+      "description": "WaterPet",
+      "url": "https://github.com/PHclaw/waterpet"
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "quickquiz",
+      "description": "QuickQuiz",
+      "url": "https://github.com/PHclaw/quickquiz"
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "tiny-quest",
+      "description": "3-minute daily challenge quests",
+      "url": "https://github.com/PHclaw/tiny-quest"
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "StepQuest",
+      "description": "Step-based map exploration game",
+      "url": "https://github.com/PHclaw/StepQuest"
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "quotedaily",
+      "description": "Daily inspirational quotes with shareable cards",
+      "url": "https://github.com/PHclaw/quotedaily"
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "lyricsgram",
+      "description": "Lyrics collection with shareable cards",
+      "url": "https://github.com/PHclaw/lyricsgram"
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "MoodPalette",
+      "description": "Mood color tracker",
+      "url": "https://github.com/PHclaw/MoodPalette"
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "pixelpet",
+      "description": "PixelPet",
+      "url": "https://github.com/PHclaw/pixelpet"
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "name": "randomquest",
+      "description": "RandomQuest",
+      "url": "https://github.com/PHclaw/randomquest"
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
+      "name": "PHclaw.github.io",
+      "description": "Personal landing page",
+      "url": "https://github.com/PHclaw/PHclaw.github.io"
+    },
+    {
+      "@type": "ListItem",
+      "position": 59,
+      "name": "openclaw-skill-pr-reviewer",
+      "description": "OpenClaw skill for automatic PR code review",
+      "url": "https://github.com/PHclaw/openclaw-skill-pr-reviewer"
+    },
+    {
+      "@type": "ListItem",
+      "position": 60,
+      "name": "openclaw-skill-dockerize",
+      "description": "OpenClaw skill for one-click Docker containerization",
+      "url": "https://github.com/PHclaw/openclaw-skill-dockerize"
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "name": "openclaw-skill-security-scan",
+      "description": "Security vulnerability scanner for codebases",
+      "url": "https://github.com/PHclaw/openclaw-skill-security-scan"
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "name": "openclaw-skill-api-doc",
+      "description": "OpenClaw skill for auto-generating API documentation from co",
+      "url": "https://github.com/PHclaw/openclaw-skill-api-doc"
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "name": "claude-code-skill-test-gen",
+      "description": "Claude Code skill for automatic unit test generation",
+      "url": "https://github.com/PHclaw/claude-code-skill-test-gen"
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "name": "claude-code-skill-refactor",
+      "description": "Claude Code skill for safe code refactoring",
+      "url": "https://github.com/PHclaw/claude-code-skill-refactor"
+    }
+  ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="./home.css?v=7" />
-<link rel="stylesheet" href="./style.css?v=9" />
+<link rel="stylesheet" href="./home.css?v=8" />
+<link rel="stylesheet" href="./style.css?v=10" />
 </head>
 <body>
 
@@ -78,7 +571,9 @@
 
   <!-- Wheel showcase -->
   <section class="wheel-section" id="wheel">
-    <canvas id="stage"></canvas>
+    <canvas id="stage" aria-label="项目轮盘交互画布"></canvas>
+    <h2 class="sr-only">项目轮盘 · 交互式浏览全部开源项目</h2>
+    <p class="sr-only">轮盘包含 7 个分类共 64 个开源项目：AI Agent 平台、Agent 基础设施、Prompt 工程、开发工具、AI 应用、效率与生活、Claude 与 OpenClaw Skills。点击分类下钻查看项目详情、技术栈与源码链接。</p>
     <div class="crumb" id="crumb">点击轮盘上的分类，浏览我的开源项目</div>
     <button class="btn hidden wheel-collapse" id="btnCollapse">收起轮盘 <kbd>Esc</kbd></button>
     <div class="wheel-hint" id="wheelHint">7 个分类 · 64 个项目 · 点击扇区开始</div>
@@ -115,6 +610,11 @@
     </aside>
 
     <div class="tooltip" id="tooltip"></div>
+<noscript><div style="max-width:760px;margin:0 auto;padding:24px;font-family:sans-serif">
+<h2>项目清单</h2><p>交互式轮盘需要启用 JavaScript。也可以直接访问：</p>
+<ul><li><a href="https://github.com/PHclaw/agentflow">agentflow — 自托管 AI Agent 平台</a></li>
+<li><a href="https://github.com/PHclaw">GitHub 全部开源项目（149 个）</a></li>
+<li><a href="https://phclaw.github.io/blog/">技术博客</a></li></ul></div></noscript>
   </section>
 
   <!-- Featured projects -->
@@ -123,8 +623,18 @@
       <div class="eyebrow">FEATURED WORK</div>
       <h2>重点项目</h2>
       <p class="featured-sub">选几个最能代表我方向的作品——完整的代码、文档与思路都在 GitHub 上。</p>
-      <div class="feat-hero" id="featHero"></div>
-      <div class="feat-grid" id="featGrid"></div>
+      <div class="feat-hero" id="featHero">
+        <div class="fh-cover"><img src="./screenshots/agentflow.png" alt="agentflow 运行截图——自托管 AI Agent 平台仪表盘" /></div>
+        <div class="fh-body">
+          <span class="fh-badge">FLAGSHIP · Python</span>
+          <h3>agentflow</h3>
+          <p class="fh-tag">自托管 AI Agent 平台</p>
+          <p class="fh-desc">自托管 AI Agent 平台：拖拽式工作流 + 知识库 RAG + 27 个内置技能，默认 SQLite 单机可跑，一条 docker compose 私有化部署。Self-hosted, OpenAI-compatible.</p>
+          <div class="fh-meta"><b>★ 46</b><span>2026</span><span>AI Agent 平台</span><span>Python · ai-agent · docker</span></div>
+          <div class="fh-links"><a class="btn primary" href="https://github.com/PHclaw/agentflow" target="_blank" rel="noopener">GitHub 仓库 ↗</a></div>
+        </div>
+      </div>
+      <div class="feat-grid" id="featGrid"><a class="feat-card" href="https://github.com/PHclaw/smeltlab" target="_blank" rel="noopener"><div class="fc-cover"><img src="./screenshots/smeltlab.png" alt="smeltlab 健康报告截图" loading="lazy" /></div><div class="fc-body"><h4>smeltlab</h4><p>AI 数据清洗 + 一键建模：上传脏数据，说一句话，拿到能训练的干净数据和模型。</p><div class="fc-foot"><span class="fc-star">★ 3</span><span>Python</span></div></div></a><a class="feat-card" href="https://github.com/PHclaw/ai-love-analysis" target="_blank" rel="noopener"><div class="fc-cover"><img src="./screenshots/ai-love-analysis.png" alt="ai-love-analysis 界面截图" loading="lazy" /></div><div class="fc-body"><h4>ai-love-analysis</h4><p>情侣聊天潜台词 AI 结构化分析平台：输出意图概率、真实心理与回复话术。</p><div class="fc-foot"><span class="fc-star">★ 2</span><span>TypeScript</span></div></div></a><a class="feat-card" href="https://github.com/PHclaw/streamstack" target="_blank" rel="noopener"><div class="fc-cover"><img src="./covers/streamstack.svg" alt="streamstack 封面插画" loading="lazy" /></div><div class="fc-body"><h4>streamstack</h4><p>AI-Native Screen Recording and Voiceover Studio——开源 Screen Studio 替代，内置 AI 配音与脚本生成。</p><div class="fc-foot"><span class="fc-star">★ 2</span><span>TypeScript</span></div></div></a><a class="feat-card" href="https://github.com/PHclaw/techdebt-warrior" target="_blank" rel="noopener"><div class="fc-cover"><img src="./covers/techdebt-warrior.svg" alt="techdebt-warrior 封面插画" loading="lazy" /></div><div class="fc-body"><h4>techdebt-warrior</h4><p>消灭技术债，成为代码勇士——GitHub issues as RPG monsters。</p><div class="fc-foot"><span class="fc-star">★ 1</span><span>TypeScript</span></div></div></a></div>
     </div>
   </section>
 
@@ -247,6 +757,6 @@
 </div>
 
 <script src="./projects.js"></script>
-<script src="./app.js?v=5"></script>
+<script src="./app.js?v=6"></script>
 </body>
 </html>

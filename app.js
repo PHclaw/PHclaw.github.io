@@ -298,7 +298,7 @@
     const list = state.cat.projects;
     carTrack.innerHTML = list.map((p, i) => `
       <div class="card" data-i="${i}">
-        <img class="card-cover" src="${p.cover}" alt="${esc(p.name)}" draggable="false" />
+        <img class="card-cover" src="${p.cover}" alt="${esc(p.name)}" draggable="false" loading="lazy" />
         <div class="card-body">
           <div class="card-top"><span class="card-num">${String(i + 1).padStart(2, '0')}</span><span class="card-status">${esc(p.status || '')}</span></div>
           <div class="card-name">${esc(p.name)}</div>
